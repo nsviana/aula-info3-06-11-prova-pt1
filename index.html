@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lista de Exercícios – Listas em Dart</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Estilo adicional -->
+  <style>
+    body {
+      background-color: #f8f9fa;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: green;
+    }
+    .container {
+      max-width: 1000px;
+      margin-top: 50px;
+      margin-bottom: 80px;
+    }
+    .card {
+      border-radius: 16px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+      transition: transform 0.2s;
+    }
+    .card:hover {
+      transform: scale(1.01);
+    }
+    pre {
+      background-color: #f1f3f5;
+      border-radius: 8px;
+      padding: 10px;
+      font-size: 0.9rem;
+      overflow-x: auto;
+    }
+    .question-title {
+      font-weight: 600;
+      color: green;
+    }
+    .table-summary {
+      margin-top: 25px;
+      background-color: #fff;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+      color: green;
+    }
+  </style>
+</head>
+<body>
+
+
+  <div class="container">
+    <h1 class="text-center mb-4 fw-bold">Lista de Exercícios – Listas em Dart</h1>
+    <p class="lead text-center text-muted">
+      Atividade Avaliativa para a Prova mensal - Tópicos Especiais em Desenvolvimento de Sistemas - INFO3 - <b>07/11/2025</b>
+    </p>
+	<p class="lead text-center text-muted">
+      Prof. Nairon Viana (nairon.viana@ifpi.edu.br)
+    </p>
+
+    <!-- Questão 1 -->
+    <div class="card my-4">
+      <div class="card-body">
+        <h5 class="question-title">Questão 1 — Lista pré-definida de inteiros: percorrer, somar e encontrar valor</h5>
+        <p>Crie um programa em Dart que utilize a seguinte lista já declarada:</p>
+        <pre><code>List&lt;int&gt; numeros = [8, 3, 10, 6, 3, 9, 2];</code></pre>
+        <p>Faça o que se pede:</p>
+        <ul>
+          <li>Mostre todos os elementos da lista em uma única linha, separados por espaço.</li>
+          <li>Calcule e mostre a soma de todos os números.</li>
+          <li>Mostre o maior e o menor número da lista.</li>
+          <li>Peça ao usuário um número e verifique se ele está presente na lista. Mostre a posição (índice) se existir.</li>
+        </ul>
+        <p><strong>Dica:</strong> use apenas <code>for</code>, <code>add</code>, <code>indexOf</code>, e estruturas condicionais.</p>
+      </div>
+    </div>
+
+    <!-- Questão 2 -->
+    <div class="card my-4">
+      <div class="card-body">
+        <h5 class="question-title">Questão 2 — Lista pré-definida de nomes: busca e remoção</h5>
+        <p>Considere a lista abaixo:</p>
+        <pre><code>List&lt;String&gt; nomes = ['Ana', 'Carlos', 'João', 'Maria', 'Carlos', 'Paula'];</code></pre>
+        <p>Peça ao usuário que digite um nome e então:</p>
+        <ul>
+          <li>Verifique se o nome digitado existe na lista.</li>
+          <li>Se existir, mostre todas as posições em que aparece.</li>
+          <li>Remova apenas a primeira ocorrência do nome usando <code>remove</code>.</li>
+          <li>Mostre a lista final após a remoção.</li>
+        </ul>
+        <p><strong>Dica:</strong> use <code>for</code>, <code>contains</code> e <code>indexOf</code>.</p>
+      </div>
+    </div>
+
+    <!-- Questão 3 -->
+    <div class="card my-4">
+      <div class="card-body">
+        <h5 class="question-title">Questão 3 — Lista construída pelo usuário (com readLineSync)</h5>
+        <p>Crie um programa que leia nomes digitados pelo usuário e os armazene em uma lista.</p>
+        <ul>
+          <li>Continue lendo até o usuário digitar uma linha vazia.</li>
+          <li>Mostre quantos nomes foram digitados e todos os nomes um por linha.</li>
+          <li>Depois, pergunte um nome para remover da lista e use <code>remove</code>.</li>
+          <li>Mostre a lista atualizada.</li>
+        </ul>
+        <p><strong>Dica:</strong> use <code>stdin.readLineSync()</code> e lembre-se de importar <code>dart:io</code>.</p>
+      </div>
+    </div>
+
+    <!-- Questão 4 -->
+    <div class="card my-4">
+      <div class="card-body">
+        <h5 class="question-title">Questão 4 — Código pronto para corrigir: inserção e remoção em posição</h5>
+        <p>Analise e corrija o código abaixo:</p>
+        <pre><code>void main() {
+  List&lt;String&gt; frutas = ['Maçã', 'Banana', 'Uva'];
+
+  print('Lista inicial: $frutas');
+
+  // Inserir uma fruta na posição 1
+  frutas.insert(1, 'Pera');
+
+  // Remover a fruta que está na posição 3
+  frutas.removeAt(3);
+
+  print('Lista final: $frutas');
+}</code></pre>
+        <p>Explique o que cada linha faz, corrija se necessário e teste o programa.</p>
+      </div>
+    </div>
+
+    <!-- Questão 5 -->
+    <div class="card my-4">
+      <div class="card-body">
+        <h5 class="question-title">Questão 5 — Código pronto para alterar: contagem e substituição</h5>
+        <p>Analise o código e modifique-o conforme solicitado:</p>
+        <pre><code>void main() {
+  List&lt;String&gt; cores = ['Azul', 'Vermelho', 'Verde', 'Amarelo', 'Azul', 'Branco'];
+
+  print('Lista original: $cores');
+
+  // TODO: contar quantas vezes uma cor aparece e substituí-la por outra
+
+  // Mostre a lista atualizada
+}</code></pre>
+        <ul>
+          <li>Peça ao usuário uma cor.</li>
+          <li>Conte quantas vezes ela aparece na lista.</li>
+          <li>Se existir, peça uma nova cor e substitua apenas a primeira ocorrência (<code>indexOf</code>).</li>
+          <li>Mostre a lista final e a quantidade encontrada.</li>
+        </ul>
+      </div>
+    </div>
+
+  <footer>
+    <p>IFPI CACAM / 2025-02 — Tópicos em Des. de Sistemas - 2025/02</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
